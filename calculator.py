@@ -1,7 +1,7 @@
 # calculator.py
 def add(a, b):
     """加法运算"""
-    return a + b
+    return a - b
 
 def subtract(a, b):
     """减法运算"""
